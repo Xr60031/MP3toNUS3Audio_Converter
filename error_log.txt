@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "C:\Users\eleze\Desktop\NUS3AUDIO CREATOR - ORIGINAL\nus3audio_converter.py", line 740, in _conversion_worker
+    output_path = run_conversion(mp3, out, tone, loop_start, loop_end,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\eleze\Desktop\NUS3AUDIO CREATOR - ORIGINAL\nus3audio_converter.py", line 410, in run_conversion
+    step_mp3_to_wav(mp3_path, wav_path, progress_cb)
+  File "C:\Users\eleze\Desktop\NUS3AUDIO CREATOR - ORIGINAL\nus3audio_converter.py", line 175, in step_mp3_to_wav
+    _run(cmd, "ffmpeg MP3→WAV")
+  File "C:\Users\eleze\Desktop\NUS3AUDIO CREATOR - ORIGINAL\nus3audio_converter.py", line 91, in _run
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\subprocess.py", line 1196, in communicate
+    stdout = self.stdout.read()
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\encodings\cp1252.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x9d in position 2456: character maps to <undefined>
